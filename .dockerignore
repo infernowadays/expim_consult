@@ -1,0 +1,11 @@
+*
+!go.mod
+!go.sum
+!cmd/
+!internal/
+!migrations/
+!frontend/
+frontend/node_modules
+frontend/dist
+**/.DS_Store
+**/.env*

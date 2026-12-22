@@ -1,0 +1,13 @@
+name: EXPIM
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Vue and Go
+        run: docker compose build app

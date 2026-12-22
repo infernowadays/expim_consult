@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="550" viewBox="0 0 840 550" role="img" aria-labelledby="title description" lang="ru">
+  <title id="title">EXPIM · Целевая система</title>
+  <desc id="description">Четыре независимых процесса загрузки сохраняют документы каждого источника. Модуль учёта проверяет поступления и продажи, а модуль сверки сопоставляет выплаты с выпиской. Кабинет обращается к API, который проверяет права.</desc>
+  <defs>
+    <style>
+      text { font: 16px Arial, sans-serif; text-anchor: middle; fill: #172945 }
+      .heading { font-size: 20px; font-weight: bold; text-anchor: start }
+      .key { font-weight: bold }
+      .note { font-size: 14px; fill: #445875 }
+      .panel { fill: #fff; stroke: #d3dce6 }
+      .line { stroke: #d3dce6 }
+      .source { fill: #f5f7fb; stroke: #adbdd2 }
+      .job { fill: #ebf2ff; stroke: #7399ed }
+      .module { fill: #e0f6ef; stroke: #57a68f }
+      .db { fill: #fff5df; stroke: #cfa660 }
+      .arrow { fill: none; stroke: #526785; stroke-width: 1.8; marker-end: url(#tip) }
+      .tip { fill: #526785 }
+      @media (prefers-color-scheme: dark) {
+        text { fill: #eff5ff }
+        .note { fill: #c3d1e4 }
+        .panel { fill: #111820; stroke: #374557 }
+        .line { stroke: #374557 }
+        .source { fill: #1d2736; stroke: #50627a }
+        .job { fill: #182f56; stroke: #668fdb }
+        .module { fill: #123b36; stroke: #49a790 }
+        .db { fill: #40321b; stroke: #b69051 }
+        .arrow { stroke: #a4b7ce }
+        .tip { fill: #a4b7ce }
+      }
+    </style>
+    <marker id="tip" markerWidth="8" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 5 0 10Z" class="tip"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="838" height="548" rx="14" class="panel"/>
+  <rect x="16" y="18" width="152" height="64" rx="9" class="source"/>
+  <text x="92" y="44.0" class="key">Кабинет</text>
+  <text x="92" y="66.0" class="note">Vue 3</text>
+  <g class="arrow"><path d="M92 83V114"/></g>
+  <rect x="16" y="116" width="152" height="64" rx="9" class="source"/>
+  <text x="92" y="142.0" class="key">Go API</text>
+  <text x="92" y="164.0" class="note">Вход и роли</text>
+  <rect x="180" y="18" width="152" height="64" rx="9" class="source"/>
+  <text x="256" y="44.0" class="key">Закупки</text>
+  <text x="256" y="66.0" class="note">1С, МойСклад, ERP</text>
+  <g class="arrow"><path d="M256 83V114"/></g>
+  <rect x="180" y="116" width="152" height="64" rx="9" class="job"/>
+  <text x="256" y="142.0" class="key">Приёмки</text>
+  <text x="256" y="164.0" class="note">Партии</text>
+  <g class="arrow"><path d="M256 181V212"/></g>
+  <rect x="344" y="18" width="152" height="64" rx="9" class="source"/>
+  <text x="420" y="44.0" class="key">Ozon</text>
+  <text x="420" y="66.0" class="note">API продавца</text>
+  <g class="arrow"><path d="M420 83V114"/></g>
+  <rect x="344" y="116" width="152" height="64" rx="9" class="job"/>
+  <text x="420" y="142.0" class="key">Импорт Ozon</text>
+  <text x="420" y="164.0" class="note">Продажи, выплаты</text>
+  <g class="arrow"><path d="M420 181V212"/></g>
+  <rect x="508" y="18" width="152" height="64" rx="9" class="source"/>
+  <text x="584" y="44.0" class="key">Wildberries</text>
+  <text x="584" y="66.0" class="note">API продавца</text>
+  <g class="arrow"><path d="M584 83V114"/></g>
+  <rect x="508" y="116" width="152" height="64" rx="9" class="job"/>
+  <text x="584" y="142.0" class="key">Импорт WB</text>
+  <text x="584" y="164.0" class="note">Продажи, выплаты</text>
+  <g class="arrow"><path d="M584 181V212"/></g>
+  <rect x="672" y="18" width="152" height="64" rx="9" class="source"/>
+  <text x="748" y="44.0" class="key">Банк</text>
+  <text x="748" y="66.0" class="note">Выписка</text>
+  <g class="arrow"><path d="M748 83V114"/></g>
+  <rect x="672" y="116" width="152" height="64" rx="9" class="job"/>
+  <text x="748" y="142.0" class="key">Платежи</text>
+  <text x="748" y="164.0" class="note">По счёту</text>
+  <g class="arrow"><path d="M748 181V212"/></g>
+  <rect x="180" y="214" width="644" height="68" rx="9" class="db"/>
+  <text x="502" y="242.0" class="key">Входящие документы · PostgreSQL</text>
+  <text x="502" y="264.0" class="note">У каждого источника своя очередь, позиция загрузки и повторы</text>
+  <rect x="258" y="348" width="230" height="70" rx="9" class="module"/>
+  <text x="373" y="377.0" class="key">Учёт товаров</text>
+  <text x="373" y="399.0" class="note">Списание по партиям</text>
+  <rect x="564" y="348" width="260" height="70" rx="9" class="module"/>
+  <text x="694" y="377.0" class="key">Сверка выплат</text>
+  <text x="694" y="399.0" class="note">По идентификатору выплаты</text>
+  <g class="arrow"><path d="M373 283V346"/></g>
+  <text x="278" y="305" class="note">Партии, продажи</text>
+  <text x="278" y="324" class="note">и расходы</text>
+  <g class="arrow"><path d="M694 283V346"/></g>
+  <text x="591" y="305" class="note">Суммы к выплате</text>
+  <text x="591" y="324" class="note">и платежи</text>
+  <rect x="16" y="458" width="152" height="70" rx="9" class="module"/>
+  <text x="92" y="487.0" class="key">Аналитика</text>
+  <text x="92" y="509.0" class="note">Отчёт за период</text>
+  <g class="arrow"><path d="M58 181V456"/></g>
+  <text x="117" y="428" class="note">Запрос</text>
+  <g class="arrow"><path d="M127 181V373Q127 383 137 383H256"/></g>
+  <text x="192" y="370" class="note">Ручной ввод</text>
+  <rect x="258" y="458" width="230" height="70" rx="9" class="db"/>
+  <text x="373" y="487.0" class="key">Журнал операций</text>
+  <text x="373" y="509.0" class="note">Операции и партии</text>
+  <rect x="564" y="458" width="260" height="70" rx="9" class="db"/>
+  <text x="694" y="487.0" class="key">Расчёты с площадками</text>
+  <text x="694" y="509.0" class="note">Выплаты и расхождения</text>
+  <g class="arrow"><path d="M373 419V456"/></g>
+  <g class="arrow"><path d="M694 419V456"/></g>
+  <g class="arrow"><path d="M169 493H256"/></g>
+  <text x="212" y="483" class="note">Чтение</text>
+</svg>

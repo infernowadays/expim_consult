@@ -1,0 +1,27 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.log
+
+# Go binaries and profiles
+/api
+/api.exe
+/bin/
+*.prof
+
+# Vue, Vite and TypeScript
+node_modules/
+/frontend/dist/
+*.tsbuildinfo
+
+# Local tools and macOS
+.idea/
+.vscode/
+.DS_Store
+
+# Artifacts left by earlier checkouts
+*.sqlite*
+__pycache__/
+.ruff_cache/
+.venv/
